@@ -10,6 +10,12 @@ CSRF, call the generated Authara browser client, and return a typed result.
 npm install @authara/react @authara/browser react
 ```
 
+The Staff account contract from Authara Core `v0.37.0` uses
+`@authara/browser` `0.15.x`. When reading the current user, use
+`account_kind` to distinguish Staff from standard accounts and handle an absent
+`organization`. Staff sessions report `organization_state.status` as
+`not_applicable`.
+
 ## Setup
 
 Create one browser client and one provider near the root of the page:
