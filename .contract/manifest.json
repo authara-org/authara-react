@@ -1,15 +1,15 @@
 {
   "browser": {
     "repository": "authara-org/authara-browser",
-    "version": "0.14.0",
-    "tag": "v0.14.0",
-    "commit": "ca16c7e6f5e5195e4d6c1bea42c5e10e50f4ca5b"
+    "version": "0.15.0",
+    "tag": "v0.15.0",
+    "commit": "926f8cd30e0532b4fc8bd3e3286f52c15035f13f"
   },
   "core": {
     "repository": "authara-org/authara",
-    "version": "v0.35.0",
-    "commit": "677399834f7361dba7b827adb078a117fa70f07e",
+    "version": "v0.37.0",
+    "commit": "b37b3094f6a92400246e6ee611c34130fdd0846d",
     "contract": "contract/openapi.yaml",
-    "contractSha256": "396300957c7a9900755f66b12a704dc1ccf35c573c00eb9da9744b05711ed591"
+    "contractSha256": "cfdc63f93c32e962cdb681c1040e6ed0b6ba2885e8063a9f2a60e1dece1fbc78"
   }
 }
